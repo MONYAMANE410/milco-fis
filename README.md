@@ -1,4 +1,4 @@
-# MILCO Financial Information System (v5)
+# MILCO Financial Information System 
 
 Made-in-Lesotho Retail Cooperative (MILCO): .
 **React** frontend, **Node.js** API, **PostgreSQL** database (managed in pgAdmin 4).
